@@ -39,15 +39,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/khesin-li-2024-bipartite-encoder-equivalence/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.24404943-khesin-li-2024-section-8-conjecture-8-3-an-elementary-proof-and-a-sharp/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/khesin-li-2024-bipartite-encoder-equivalence/khesin-li-2024-bipartite-encoder-equivalence/zh/) · [Read in English](https://papers.trureturing.org/khesin-li-2024-bipartite-encoder-equivalence/khesin-li-2024-bipartite-encoder-equivalence/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.24404943-khesin-li-2024-section-8-conjecture-8-3-an-elementary-proof-and-a-sharp/khesin-li-2024-bipartite-encoder-equivalence/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.24404943-khesin-li-2024-section-8-conjecture-8-3-an-elementary-proof-and-a-sharp/khesin-li-2024-bipartite-encoder-equivalence/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/khesin-li-2024-bipartite-encoder-equivalence/khesin-li-2024-bipartite-encoder-equivalence/slides/) ([sources](books/khesin-li-2024-bipartite-encoder-equivalence/slides/)) · [Videos](https://papers.trureturing.org/khesin-li-2024-bipartite-encoder-equivalence/khesin-li-2024-bipartite-encoder-equivalence/films/) ([sources](books/khesin-li-2024-bipartite-encoder-equivalence/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.24404943-khesin-li-2024-section-8-conjecture-8-3-an-elementary-proof-and-a-sharp/khesin-li-2024-bipartite-encoder-equivalence/slides/) ([sources](books/khesin-li-2024-bipartite-encoder-equivalence/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.24404943-khesin-li-2024-section-8-conjecture-8-3-an-elementary-proof-and-a-sharp/khesin-li-2024-bipartite-encoder-equivalence/films/) ([sources](books/khesin-li-2024-bipartite-encoder-equivalence/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/khesin-li-2024-bipartite-encoder-equivalence/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.24404943-khesin-li-2024-section-8-conjecture-8-3-an-elementary-proof-and-a-sharp/mathesis-materials.json).
 
 ## Book and formalization
 
